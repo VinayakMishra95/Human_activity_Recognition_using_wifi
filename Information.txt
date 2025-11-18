@@ -1,0 +1,12 @@
+The zip folder contains 2 notebooks:
+1)The Actual Code of Human activity recognition.
+2)Cropping code-
+Python script processes images from multiple directories, extracting time-related information from the x-axis using OCR (Tesseract). It first loads the images and applies text recognition to determine the total duration and time interval from numerical values detected near the axis. Based on this extracted data, it calculates how many vertical slices are needed and divides the image accordingly. Each image is then cropped into four horizontal sections and multiple vertical slices depending on the extracted duration and interval. Finally, the cropped segments are saved in structured subdirectories named after their original folder, making them ready for further analysis.
+
+
+
+
+
+
+
+
